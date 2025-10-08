@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Shoutout</title>
+    <link href="src/output.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/c99f400fec.js" crossorigin="anonymous"></script>
+</head>
+<body class="bg-gradient-to-l from-orange-400 via-pink-500 to-purple-300 font-sans min-h-screen">
+    <header>
+        <nav class="sticky top-0 bg-gradient-to-l from-orange-300 via-pink-400 to-purple-100 p-5 flex items-center gap-3">
+            <i class="fa-solid fa-cake-candles fa-beat fa-2xl text-red-600"></i>
+            <p class="font-bold text-lg">Birthday Shout-out Corner!</p>
+        </nav>
+    </header>
+    <div class="p-10">
+        <main class="border border-amber-400 bg-pink-200 rounded-lg w-100 flex flex-col items-center justify-center">
+    <form id="userForm" class="flex flex-col gap-3 items-center mb-4 mt-4">
+        <label for="userName" class="font-bold">Your Name</label>
+        <input type="text" placeholder="Your first name" id="userName" required class="rounded-sm border border-white/40 bg-white/30 backdrop-blur-md p-2 font-bold text-sky-900 placeholder-zinc-500 w-full caret-pink-500 outline-pink-500 mb-4">
+
+        <label for="userAge" class="font-bold">Your Age</label>
+        <input type="number" placeholder="Your age" id="userAge" required class="rounded-sm border border-white/40 bg-white/30 backdrop-blur-md p-2 font-bold text-sky-900 placeholder-zinc-500 w-full caret-pink-500 outline-pink-500 mb-4">
+
+        <button type="submit" id="btn" class="cursor-pointer rounded-sm bg-pink-500 py-2 px-4 font-bold transition-colors hover:bg-purple-300 hover:shadow-lg hover:shadow-black/20 mt-4">Celebrate me!</button>
+    </form>
+    <div class="mt-6 space-y-3 text-center font-bold" id="output"></div>
+    <div class="mt-6 text-center mb-4 ml-4" id="wishes"></div>
+</main>
+   </div>
+   <script src="script.js"></script>
+</body>
+</html>
